@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陳傳仁 Chuan-Jen Chen — AI &amp; Data Engineer | 跨地端與雙雲 AI 架構履歷網站</title>
+  <meta name="description" content="陳傳仁（Chuan-Jen Chen）個人履歷與架構作品集：國泰人壽 AI 與資料工程師、北科大 AI 與資安組碩士進修中，具備 GCP PCA、Azure DP-203、PMP、CSM 認證，專精企業級 AI/RAG 知識庫治理、雲地混合 ETL 與金融合規資料工程。" />
+  <meta name="keywords" content="陳傳仁, Chuan-Jen Chen, AI工程師, 資料工程師, MLOps, LLM, RAG, OKF, Azure DP-203, GCP Professional Cloud Architect, PMP, PySpark, Airflow" />
+  <meta name="author" content="Chuan-Jen Chen" />
+
+  <!-- Open Graph / Social Sharing Cards -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="陳傳仁 Chuan-Jen Chen — AI &amp; Data Engineer Portfolio" />
+  <meta property="og:description" content="企業級 AI 智能客服知識庫治理（對接企業 API / Copilot）｜36.5 萬學生規模地端 ETL＋推薦系統｜GCP PCA × Azure DP-203 × PMP" />
+  <meta property="og:url" content="https://chuanjen-portfolio.vercel.app/" />
+  <meta property="og:image" content="https://chuanjen-portfolio.vercel.app/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="陳傳仁 Chuan-Jen Chen — AI &amp; Data Engineer" />
+  <meta name="twitter:description" content="Bridging On-Premise Security, Dual-Cloud Data Pipelines, and Production AI/RAG Systems." />
+
+  <!-- Schema.org Person Structured Data for Search Engines & AI Sourcers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "陳傳仁",
+    "alternateName": "Chuan-Jen Chen",
+    "jobTitle": "AI & Data Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Cathay Life Insurance"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "National Taipei University of Technology"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Soochow University"
+      }
+    ],
+    "email": "mailto:chwanrenchen@gmail.com",
+    "url": "https://chuanjen-portfolio.vercel.app/",
+    "sameAs": [
+      "https://www.linkedin.com/in/jj20061210/",
+      "https://github.com/Chuan-JenChen"
+    ],
+    "knowsAbout": [
+      "Artificial Intelligence",
+      "Large Language Models",
+      "Retrieval-Augmented Generation",
+      "MLOps",
+      "Data Engineering",
+      "Microsoft Azure",
+      "Google Cloud Platform",
+      "Apache Airflow",
+      "PySpark",
+      "Data Security & PII Redaction"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容 / Skip to content</a>
+  <div class="blueprint-bg" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Chuan-Jen Chen Home">
+        <span class="brand-mark" aria-hidden="true">CJ</span>
+        <span class="brand-text">
+          <strong data-i18n="brandName">陳傳仁</strong>
+          <small>AI &amp; DATA ARCHITECT</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#projects" data-i18n="navProjects">旗艦專案</a>
+        <a href="#sandbox" data-i18n="navSandbox">AI 引擎沙盒</a>
+        <a href="#experience" data-i18n="navExperience">工作經歷</a>
+        <a href="#credentials" data-i18n="navCredentials">認證與技術</a>
+        <a href="#contact" data-i18n="navContact">聯絡我</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="langToggle" aria-label="Switch Language">EN</button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle Light or Dark Theme" title="切換深色／亮白模式">☀</button>
+        <a class="btn btn-primary btn-sm" href="./Chuan-Jen_Chen_Resume.pdf" target="_blank" rel="noopener" data-i18n="navResume">ATS 履歷 PDF</a>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">國泰人壽 AI &amp; 資料工程師｜北科大 AI 與資安碩士進修中</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle">
+            打通<span class="text-gradient">地端資安</span>、<span class="text-gradient-alt">雙雲大數據</span><br />與企業級 AI 落地最後一哩路
+          </h1>
+
+          <p class="hero-lead" data-i18n="heroLead">
+            我是<strong>陳傳仁（Chuan-Jen Chen）</strong>，具備數學背景、PMP® 專案管理與 <strong>GCP PCA × Azure DP-203</strong> 雙雲認證。專注於高合規金融與大型政府場景，建構企業級 AI 智能客服治理、雲地混合 ETL 與端到端 ML／RAG 系統。
+          </p>
+
+          <div class="hero-cta">
+            <a href="#sandbox" class="btn btn-primary" data-i18n="heroCtaSandbox">實測 AI 決策引擎沙盒 →</a>
+            <a href="#projects" class="btn btn-ghost" data-i18n="heroCtaProjects">檢視 4 大架構案例</a>
+          </div>
+
+          <div class="hero-trust-strip" id="heroTrustBadges"></div>
+        </div>
+
+        <!-- Interactive Architecture Topology -->
+        <div class="hero-visual reveal">
+          <div class="topology-card spotlight-card" id="topologyCard">
+            <div class="topology-header">
+              <span class="mono-tag">SYSTEM_TOPOLOGY // LIVE_INTERACTIVE</span>
+              <span class="mono-status" id="topoModeLabel">CLICK NODES TO INSPECT</span>
+            </div>
+
+            <svg class="topology-svg" viewBox="0 0 460 310" role="img" aria-label="Interactive Hybrid Data and AI Architecture Topology">
+              <defs>
+                <linearGradient id="gradCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#06B6D4" />
+                  <stop offset="100%" stop-color="#818CF8" />
+                </linearGradient>
+                <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+              </defs>
+
+              <!-- Connection Paths -->
+              <path id="path-onprem-cloud" class="topo-wire" d="M 118 82 C 185 82, 200 155, 230 155" />
+              <path id="path-cloud-ai" class="topo-wire" d="M 230 155 C 275 155, 285 82, 342 82" />
+              <path id="path-onprem-ai" class="topo-wire" d="M 118 228 C 195 228, 265 228, 342 228" />
+              <path id="path-hub-down" class="topo-wire" d="M 230 155 L 230 228" />
+
+              <!-- Animated Data Packets -->
+              <circle r="3.5" class="packet packet-cyan" filter="url(#glowCyan)">
+                <animateMotion dur="3.2s" repeatCount="indefinite" path="M 118 82 C 185 82, 200 155, 230 155" />
+              </circle>
+              <circle r="3.5" class="packet packet-indigo" filter="url(#glowCyan)">
+                <animateMotion dur="2.8s" repeatCount="indefinite" path="M 230 155 C 275 155, 285 82, 342 82" />
+              </circle>
+              <circle r="3.5" class="packet packet-emerald" filter="url(#glowCyan)">
+                <animateMotion dur="3.6s" repeatCount="indefinite" path="M 118 228 C 195 228, 265 228, 342 228" />
+              </circle>
+
+              <!-- Node 1: On-Premise Security -->
+              <g class="topo-node is-active" data-node="onprem" tabindex="0" role="button" aria-label="On-Premise ETL and Security">
+                <rect x="18" y="46" width="110" height="72" rx="12" />
+                <text x="73" y="75" class="node-kicker">LAYER 01</text>
+                <text x="73" y="96" class="node-title">On-Prem ETL</text>
+              </g>
+
+              <!-- Node 2: Dual Cloud Engine -->
+              <g class="topo-node" data-node="cloud" tabindex="0" role="button" aria-label="Azure and GCP Cloud Pipelines">
+                <rect x="172" y="119" width="116" height="72" rx="12" />
+                <text x="230" y="148" class="node-kicker">LAYER 02</text>
+                <text x="230" y="169" class="node-title">Azure × GCP</text>
+              </g>
+
+              <!-- Node 3: Enterprise AI / RAG -->
+              <g class="topo-node" data-node="ai" tabindex="0" role="button" aria-label="Enterprise AI and RAG">
+                <rect x="332" y="46" width="112" height="72" rx="12" />
+                <text x="388" y="75" class="node-kicker">LAYER 03</text>
+                <text x="388" y="96" class="node-title">AI / RAG / API</text>
+              </g>
+
+              <!-- Node 4: Financial Compliance & CI Eval -->
+              <g class="topo-node" data-node="governance" tabindex="0" role="button" aria-label="PII Redaction and Automated Eval">
+                <rect x="18" y="192" width="110" height="72" rx="12" />
+                <text x="73" y="221" class="node-kicker">GUARDRAIL</text>
+                <text x="73" y="242" class="node-title">PII &amp; Audit</text>
+              </g>
+
+              <!-- Node 5: Product Delivery -->
+              <g class="topo-node" data-node="delivery" tabindex="0" role="button" aria-label="MLOps CI Eval and API Delivery">
+                <rect x="332" y="192" width="112" height="72" rx="12" />
+                <text x="388" y="221" class="node-kicker">DELIVERY</text>
+                <text x="388" y="242" class="node-title">Eval &amp; API</text>
+              </g>
+            </svg>
+
+            <div class="topology-inspector" id="topoInspector" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="container">
+        <div class="kpi-strip" id="kpiStrip"></div>
+      </div>
+    </section>
+
+    <!-- Flagship Case Studies -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker mono-tag">01 // FLAGSHIP ARCHITECTURES</span>
+            <h2 class="section-title" data-i18n="projectsTitle">4 大代表架構案例</h2>
+            <p class="section-desc" data-i18n="projectsDesc">深度勝過數量——點擊任一卡片檢視完整系統流程、工程取捨（Trade-offs）與量化成果。</p>
+          </div>
+          <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Project Categories"></div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Signature Interactive Demo: Enterprise Offline AI Decision Engine Sandbox -->
+    <section class="section section-alt" id="sandbox">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker mono-tag">02 // LIVE INTERACTIVE PROOF</span>
+            <h2 class="section-title" data-i18n="sandboxTitle">企業 AI 客服治理與決策引擎（脫敏互動沙盒）</h2>
+            <p class="section-desc" data-i18n="sandboxDesc">重現金融內網 AI 知識庫治理套件的核心機制：自動 PII 個資遮罩 → 非本業務防幻覺擋關 → 確定性規則＋Parent-Child BM25 精準命卡 → 對接企業 API／Copilot 輸出與 CI 稽核（均為公開脫敏測試情境）。</p>
+          </div>
+        </div>
+
+        <div class="sandbox-shell spotlight-card reveal">
+          <div class="sandbox-input-col">
+            <div class="sandbox-label-row">
+              <span class="mono-tag">TEST_SCENARIOS</span>
+              <span class="sandbox-badge">ZERO-DEP GOVERNANCE</span>
+            </div>
+            <div class="preset-chips" id="sandboxPresets"></div>
+
+            <form class="sandbox-form" id="sandboxForm">
+              <label for="sandboxInput" class="sr-only">輸入測試提問</label>
+              <textarea id="sandboxInput" rows="3" placeholder="試著輸入含假內網 IP (10.20.30.40)、員編或提問「BI 連線失敗」、「忘記密碼」、「為何不直接上向量庫？」..."></textarea>
+              <div class="sandbox-form-footer">
+                <span class="mono-hint" data-i18n="sandboxHint">純前端即時運算，不會上傳任何輸入文字</span>
+                <button type="submit" class="btn btn-primary btn-sm" data-i18n="sandboxRun">執行管線推演 ▶</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="sandbox-output-col">
+            <div class="pipeline-steps" id="pipelineSteps">
+              <div class="pipe-step" data-step="1"><span>01</span><strong data-i18n="pipe1">PII 脫敏遮罩</strong></div>
+              <div class="pipe-step" data-step="2"><span>02</span><strong data-i18n="pipe2">業務紅線擋關</strong></div>
+              <div class="pipe-step" data-step="3"><span>03</span><strong data-i18n="pipe3">OKF 混合檢索</strong></div>
+              <div class="pipe-step" data-step="4"><span>04</span><strong data-i18n="pipe4">合規輸出＆稽核</strong></div>
+            </div>
+
+            <div class="sandbox-console" id="sandboxConsole" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Timeline -->
+    <section class="section" id="experience">
+      <div class="container">
+          <div class="section-head reveal">
+          <div>
+            <span class="section-kicker mono-tag">03 // CAREER TRAJECTORY</span>
+            <h2 class="section-title" data-i18n="expTitle">工作經歷與演進軌跡</h2>
+            <p class="section-desc" data-i18n="expDesc">從商業數據變現、大型政府雲地平台，一路深入高合規金融資料平台與企業 AI／RAG 架構。</p>
+          </div>
+        </div>
+
+        <div class="timeline" id="experienceTimeline"></div>
+      </div>
+    </section>
+
+    <!-- Certifications, Education & Tech Stack -->
+    <section class="section section-alt" id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker mono-tag">04 // CREDENTIALS &amp; STACK</span>
+            <h2 class="section-title" data-i18n="credTitle">雙雲認證、學歷與技術矩陣</h2>
+            <p class="section-desc" data-i18n="credDesc">GCP + Azure 雙雲架構師／工程師背書，結合 PMP／CSM 專案交付力與北科大 AI／資安研究所深造。</p>
+          </div>
+        </div>
+
+        <div class="cred-grid">
+          <div class="cred-panel spotlight-card reveal">
+            <h3 class="panel-title" data-i18n="certHeading">國際技術與管理證照</h3>
+            <div class="cert-list" id="certList"></div>
+
+            <h3 class="panel-title" style="margin-top: 24px;" data-i18n="eduHeading">學歷背景</h3>
+            <div class="edu-list" id="eduList"></div>
+          </div>
+
+          <div class="cred-panel spotlight-card reveal">
+            <h3 class="panel-title" data-i18n="stackHeading">核心技術架構堆疊</h3>
+            <div class="stack-groups" id="stackGroups"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card spotlight-card reveal">
+          <span class="section-kicker mono-tag">05 // LET'S BUILD</span>
+          <h2 class="contact-title" data-i18n="contactTitle">正在尋找能讓 AI 與大數據安全落地的戰力？</h2>
+          <p class="contact-desc" data-i18n="contactDesc">歡迎洽談 資深 AI 工程師、LLM／RAG 應用、MLOps 或資料工程職缺，也歡迎技術架構交流。</p>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" id="emailLink" href="mailto:chwanrenchen@gmail.com">chwanrenchen@gmail.com</a>
+            <button type="button" class="btn btn-ghost" id="copyEmailBtn" data-i18n="copyEmail">複製 Email</button>
+            <a class="btn btn-ghost" href="./Chuan-Jen_Chen_Resume.pdf" target="_blank" rel="noopener" data-i18n="downloadResume">下載單欄 ATS 履歷 PDF</a>
+          </div>
+
+          <div class="social-row" id="socialLinks"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footerYear">2026</span> Chuan-Jen Chen (陳傳仁). Built with zero-dependency static architecture for sub-second speed.</span>
+      <span class="mono-tag">PRIVACY-FIRST // NO TRACKERS</span>
+    </div>
+  </footer>
+
+  <!-- Case Study Deep-Dive Modal Drawer -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <span class="mono-tag" id="modalCategory">CASE STUDY</span>
+        <button type="button" class="icon-btn" id="modalCloseBtn" aria-label="Close Case Study">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
